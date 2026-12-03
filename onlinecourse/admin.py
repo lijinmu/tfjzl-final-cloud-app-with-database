@@ -34,7 +34,7 @@ class LessonAdmin(admin.ModelAdmin):
 
 class QuestionAdmin(admin.ModelAdmin):
     inlines = [ChoiceInline]
-    list_display = ['content']
+    list_display = ['course', 'content']
 
 # <HINT> Register Question and Choice models here
 
